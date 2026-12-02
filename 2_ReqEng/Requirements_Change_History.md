@@ -13,6 +13,7 @@ The **Revision History** of the SRS lists the document versions (who changed whi
 | OQ-x | Open questions, see [Open_Questions.md](Open_Questions.md) |
 | Review | Internal consistency review of the SRS by Team 8 (30 Nov and 1 Dec 2026) |
 | Feedback | Feedback on the SRS draft received on 1 Dec 2026 |
+| Change list | Change list before acceptance from the reviewing group, received on 2 Dec 2026 |
 | Team meeting | Team 8 decision in the team meetings on 30 Nov and 1 Dec 2026 |
 
 **Change types:** *Changed* = content of an existing requirement changed, *Added* = new requirement, *Deleted* = requirement removed.
@@ -58,14 +59,33 @@ These decisions changed or narrowed what the Inception Document had proposed. Th
 | FR-NOT-05 | 1 Dec 2026 | Deleted | Notification about a price change removed | Follows from FR-RID-11 (price can no longer be changed) |
 | FR-RID-12 | 1 Dec 2026 | Deleted | Rule "start and destination city cannot be changed if bookings exist" removed; cities are not editable according to FR-RID-11 anyway | Review (FR-RID-11 and FR-RID-12 overlapped) |
 | Recurring rides (FR-RID-18 ff.) | 1 Dec 2026 | Deleted | Weekly recurring rides / ride series removed from the scope | Team meeting (reduce scope to the prototype, D-42) |
-| TC-QUA-01 – TC-QUA-06 (5.4.1) | 1 Dec 2026 | Added | Test cases with procedure and pass criterion for the quality requirements NFR-QUA-01 – 05 | Review (quality requirements must be verifiable) |
-
+| TC-QUA-01 – TC-QUA-05 (5.4.1) | 1 Dec 2026 | Added | Test cases with procedure and pass criterion for the quality requirements NFR-QUA-01 – 05 | Review (quality requirements must be verifiable) |
+| FR-SEA-11, IF-UI-04 | 1 Dec 2026 | Deleted | Filter "minimum rating" removed (FR-SEA-11 deleted; IF-UI-04 and UC-05 adjusted on 2 Dec 2026) | Team meeting; ratings are a later version (D-42); Change list 1.3 |
+| NFR-PER-01, NFR-PER-02 | 30 Nov – 1 Dec 2026 (date to be checked) | Changed | 2 s → 10 s (lists), 5 s → 15 s (seat count) | Team 8 (reason to be added) |
+| NFR-PER-01, NFR-PER-02 | 2 Dec 2026 | Changed | 10 s → **2 s** (lists), 15 s → **5 s** (seat count) | Change list 2.6; 10 s is not a meaningful target for loading a list |
+| FR-COS-01 | 2 Dec 2026 | Changed | "If a ride is published or modified, the system shall update the price per seat" → the system **stores the price per seat when the ride is published; the price shall not be changed after publication** | Change list 1.1; consistent with FR-RID-11 |
+| FR-NOT-07 | 2 Dec 2026 | Added | If the driver accepts or declines a seat request, the system shall notify the passenger (UC-09 used FR-NOT-02, which only covers changes of the ride) | Change list 1.7; D-38 |
+| FR-NOT-01 | 2 Dec 2026 | Changed | Notification via "e-mail/external push service" → **push notification and badge** only | Change list 1.12; IF-SW-02, IF-UI-06 |
+| FR-BOO-07 | 2 Dec 2026 | Changed | Driver cancels ride: "all associated bookings" → all bookings in the state **"requested" or "confirmed"** are cancelled | Change list 1.12 (rewording); completed or declined bookings must not change |
+| FR-BOO-08 | 2 Dec 2026 | Changed | Completion request at the "scheduled completion time" → at the **estimated arrival** | Change list 1.16; D-40 (only an estimated arrival time exists) |
+| FR-BOO-09 | 2 Dec 2026 | Changed | "the driver or one associated passenger" → the driver or **at least one passenger with a confirmed booking**; UC-12 adjusted | Change list 2.1; D-40 |
+| FR-BOO-10 | 2 Dec 2026 | Added | If nobody confirms the completion within **24 hours after the estimated arrival**, all confirmed bookings are set to "completed" | Change list 2.1; D-40 (no consequences if nobody confirms); otherwise no rating would be possible |
+| FR-BOO-11 | 2 Dec 2026 | Added | When a ride departs, all bookings still "requested" are set to **"declined"** and the passengers are notified | Change list 2.4 (unanswered seat requests had no end state) |
+| FR-CHA-02, NFR-SEC-07 | 2 Dec 2026 | Changed | Chats deleted 14 days after the booking is "completed" → 14 days after the **later of the last shared ride (confirmed/completed booking) and the last message**; 30 days if a non-payment report is open. NFR-SEC-07 now refers to FR-CHA-02 for chats | Change list 2.2; D-29, D-36 (covers chats about ride requests, declined/cancelled bookings and reused chats) |
+| FR-RAT-01 | 2 Dec 2026 | Changed | Rating allowed after "completed" → allowed **once, until 14 days after the departure** | Change list 1.12 (rewording); BR-06, D-36 |
+| FR-RAT-06 | 2 Dec 2026 | Changed | Average below 2 stars with at least 2 ratings: **automatic 7-day suspension → report for moderation** (moderator decides on the suspension) | Change list 2.3; BR-07 (only moderators suspend users, D-24 – D-26) |
+| FR-MOD-04 | 2 Dec 2026 | Changed | Non-payment: suspension period now **selected according to FR-MOD-09** (7 days or permanent) | Change list 2.3; D-33 |
+| FR-MOD-06 | 2 Dec 2026 | Changed | Suspension cancels upcoming rides and bookings **and notifies the affected users** | Change list 1.12 (rewording); consistent with UC-14 |
+| TC-QUA-03 (5.4.1) | 2 Dec 2026 | Deleted | Test case for NFR-QUA-03 (portability) removed | Change list 1.9 |
+| Scope (1.4) | 2 Dec 2026 | Changed | Recurring rides and sharing rides as links → **later version**; drafts, payment confirmation by both sides, 99 % availability and generated display names (first name + initial) → **out of scope**; reservations such as "if confirmed as a project requirement" removed; identity check → verification of the DHBW e-mail address | Change list 1.11, 2.5; D-42 |
 ---
 
 ## 3. Still open
 
 | ID | Topic | Status |
 | --- | --- | --- |
-| FR-RAT-06, FR-MOD-09 | Threshold (2 stars, 2 ratings) and suspension period (7 days) | Proposal by Team 8, confirmation by Team 7 pending (OQ-17) |
+| FR-RAT-06, FR-MOD-09 | Threshold (2 stars, 2 ratings) now creates a report; suspension period 7 days or permanent, chosen by the moderator | Proposal by Team 8, confirmation by Team 7 pending (OQ-17) |
+| FR-BOO-10 | Automatic completion 24 h after the estimated arrival | Proposal by Team 8 (change list 2.1), confirmation by Team 7 pending |
+| TBD-06, TBD-07 | Hosting environment on DHBW servers; library for end-to-end encryption | Open, to be decided in Part II |
 | IF-UI-08 – 10, FR-MOD-07 – 11 | Moderator UI and workflow | Proposal by Team 8, confirmation by Team 7 pending |
 | – | Report categories | Still to be defined by Team 7 (D-27, OQ-18) |
