@@ -1,11 +1,11 @@
 <mxfile host="app.diagrams.net">
   <diagram id="ooa-issue2-module-plans" name="OOA Issue 2 - Module Plans and Import">
-    <mxGraphModel dx="3660" dy="1029" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2050" pageHeight="1150" math="0" shadow="0">
+    <mxGraphModel dx="1610" dy="2179" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2050" pageHeight="1150" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="2" parent="1" style="text;html=0;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#000000;" value="DHBW Compass App OOA Analysis Class Diagram #2 (Module Plans, Handbooks and Import)" vertex="1">
-          <mxGeometry height="30" width="1100" x="-320" y="15" as="geometry" />
+          <mxGeometry height="30" width="1100" x="30" y="-12" as="geometry" />
         </mxCell>
         <mxCell id="rz-bx2mCqq3L9wB7F8ty-99" edge="1" parent="1" source="3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="21" value="selects">
           <mxGeometry relative="1" x="0.1825" as="geometry">
