@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" content="&lt;mxfile host=&quot;app.diagrams.net&quot;&gt;
+  &lt;diagram id=&quot;ooa-issue3-usecases&quot; name=&quot;OOA Issue 3 - Use Cases&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1200&quot; dy=&quot;800&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1000&quot; pageHeight=&quot;610&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;title&quot; parent=&quot;1&quot; style=&quot;text;html=0;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#000000;&quot; value=&quot;DHBW Compass App Use Case Diagram #3 (Grade Tracking, Simulation, Forecast and Target Planning)&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;8&quot; width=&quot;940&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;boundary&quot; parent=&quot;1&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;verticalAlign=top;align=center;fontStyle=1;fontSize=14;spacingTop=4;&quot; value=&quot;DHBW Compass App&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;190&quot; y=&quot;50&quot; width=&quot;770&quot; height=&quot;535&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;actor&quot; parent=&quot;1&quot; style=&quot;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;Signed-in User&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;60&quot; y=&quot;295&quot; width=&quot;40&quot; height=&quot;80&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc06&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;[UC-06]&amp;lt;br&amp;gt;Record achieved grades&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;250&quot; y=&quot;100&quot; width=&quot;240&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc07a&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;[UC-07]&amp;lt;br&amp;gt;Simulate overall average&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;250&quot; y=&quot;228&quot; width=&quot;240&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc07b&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;[UC-07]&amp;lt;br&amp;gt;Request module forecast&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;250&quot; y=&quot;356&quot; width=&quot;240&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc08&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;[UC-08]&amp;lt;br&amp;gt;Plan target average&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;250&quot; y=&quot;484&quot; width=&quot;240&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;calc&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;Calculate ECTS-&amp;lt;br&amp;gt;weighted average&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;660&quot; y=&quot;295&quot; width=&quot;250&quot; height=&quot;80&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;err&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;Show calculation error&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;660&quot; y=&quot;110&quot; width=&quot;250&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;unreach&quot; parent=&quot;1&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontSize=12;&quot; value=&quot;Show unreachable-&amp;lt;br&amp;gt;target result&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;660&quot; y=&quot;484&quot; width=&quot;250&quot; height=&quot;74&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;a1&quot; parent=&quot;1&quot; source=&quot;actor&quot; target=&quot;uc06&quot; edge=&quot;1&quot; style=&quot;endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;a2&quot; parent=&quot;1&quot; source=&quot;actor&quot; target=&quot;uc07a&quot; edge=&quot;1&quot; style=&quot;endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;a3&quot; parent=&quot;1&quot; source=&quot;actor&quot; target=&quot;uc07b&quot; edge=&quot;1&quot; style=&quot;endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;a4&quot; parent=&quot;1&quot; source=&quot;actor&quot; target=&quot;uc08&quot; edge=&quot;1&quot; style=&quot;endArrow=none;startArrow=none;html=1;strokeColor=#000000;strokeWidth=1.2;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;i1&quot; parent=&quot;1&quot; source=&quot;uc06&quot; target=&quot;calc&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«include»&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;i2&quot; parent=&quot;1&quot; source=&quot;uc07a&quot; target=&quot;calc&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«include»&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;i3&quot; parent=&quot;1&quot; source=&quot;uc07b&quot; target=&quot;calc&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«include»&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;i4&quot; parent=&quot;1&quot; source=&quot;uc08&quot; target=&quot;calc&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«include»&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;x1&quot; parent=&quot;1&quot; source=&quot;err&quot; target=&quot;calc&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«extend»&amp;lt;br&amp;gt;[missing ECTS]&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;x2&quot; parent=&quot;1&quot; source=&quot;unreach&quot; target=&quot;uc08&quot; edge=&quot;1&quot; style=&quot;endArrow=open;endFill=0;endSize=10;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;«extend»&amp;lt;br&amp;gt;[target unreachable]&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;" style="background:#ffffff">
+<rect x="0" y="0" width="1000" height="610" fill="#fff"/>
+<text x="40" y="28" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#000">DHBW Compass App Use Case Diagram #3 (Grade Tracking, Simulation, Forecast and Target Planning)</text>
+<rect x="190" y="50" width="770" height="535" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="575.0" y="70" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#000">DHBW Compass App</text>
+<line x1="100.0" y1="321.3" x2="320.6" y2="170.7" stroke="#000" stroke-width="1.2"/>
+<line x1="100.0" y1="330.2" x2="275.5" y2="287.8" stroke="#000" stroke-width="1.2"/>
+<line x1="100.0" y1="339.0" x2="269.3" y2="372.9" stroke="#000" stroke-width="1.2"/>
+<line x1="100.0" y1="347.8" x2="318.0" y2="487.7" stroke="#000" stroke-width="1.2"/>
+<line x1="435.1" y1="168.1" x2="715.4" y2="301.8" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="703.3,301.6 715.4,301.8 707.6,292.5" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="475.3" y1="282.8" x2="674.4" y2="316.3" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="662.7,319.4 674.4,316.3 664.4,309.6" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="479.3" y1="377.7" x2="670.4" y2="351.0" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="660.2,357.5 670.4,351.0 658.9,347.6" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="438.0" y1="490.5" x2="712.4" y2="367.6" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="704.4,376.6 712.4,367.6 700.3,367.5" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="785.0" y1="184.0" x2="785.0" y2="295.0" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="780.0,284.0 785.0,295.0 790.0,284.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<line x1="660.0" y1="521.0" x2="490.0" y2="521.0" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="501.0,516.0 490.0,521.0 501.0,526.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<rect x="546.1" y="227.9" width="58.2" height="14" fill="#fff"/>
+<text x="575.3" y="238.9" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«include»</text>
+<rect x="545.7" y="292.6" width="58.2" height="14" fill="#fff"/>
+<text x="574.8" y="303.6" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«include»</text>
+<rect x="545.7" y="357.4" width="58.2" height="14" fill="#fff"/>
+<text x="574.9" y="368.4" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«include»</text>
+<rect x="546.1" y="422.0" width="58.2" height="14" fill="#fff"/>
+<text x="575.2" y="433.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«include»</text>
+<rect x="741.5" y="225.5" width="87.1" height="28" fill="#fff"/>
+<text x="785.0" y="236.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«extend»</text>
+<text x="785.0" y="250.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">[missing ECTS]</text>
+<rect x="516.6" y="507.0" width="116.9" height="28" fill="#fff"/>
+<text x="575.0" y="518.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">«extend»</text>
+<text x="575.0" y="532.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">[target unreachable]</text>
+<g fill="none" stroke="#000" stroke-width="1.2"><ellipse cx="80.0" cy="305.0" rx="10.0" ry="10.0" fill="#fff"/><line x1="80.0" y1="315.0" x2="80.0" y2="348.3333333333333"/><line x1="60" y1="321.6666666666667" x2="100" y2="321.6666666666667"/><line x1="80.0" y1="348.3333333333333" x2="60" y2="375"/><line x1="80.0" y1="348.3333333333333" x2="100" y2="375"/></g>
+<text x="80.0" y="391" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Signed-in User</text>
+<ellipse cx="370.0" cy="137.0" rx="120.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="370.0" y="133.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">[UC-06]</text>
+<text x="370.0" y="148.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Record achieved grades</text>
+<ellipse cx="370.0" cy="265.0" rx="120.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="370.0" y="261.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">[UC-07]</text>
+<text x="370.0" y="276.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Simulate overall average</text>
+<ellipse cx="370.0" cy="393.0" rx="120.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="370.0" y="389.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">[UC-07]</text>
+<text x="370.0" y="404.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Request module forecast</text>
+<ellipse cx="370.0" cy="521.0" rx="120.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="370.0" y="517.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">[UC-08]</text>
+<text x="370.0" y="532.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Plan target average</text>
+<ellipse cx="785.0" cy="335.0" rx="125.0" ry="40.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="785.0" y="331.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Calculate ECTS-</text>
+<text x="785.0" y="346.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">weighted average</text>
+<ellipse cx="785.0" cy="147.0" rx="125.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="785.0" y="151.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Show calculation error</text>
+<ellipse cx="785.0" cy="521.0" rx="125.0" ry="37.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<text x="785.0" y="517.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">Show unreachable-</text>
+<text x="785.0" y="532.5" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">target result</text>
+</svg>

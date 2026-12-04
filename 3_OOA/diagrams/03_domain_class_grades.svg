@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="740" viewBox="0 0 1640 740" content="&lt;mxfile host=&quot;app.diagrams.net&quot;&gt;
+  &lt;diagram id=&quot;ooa-issue3-grades&quot; name=&quot;OOA Issue 3 - Grades&quot;&gt;
+    &lt;mxGraphModel dx=&quot;1600&quot; dy=&quot;900&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;1640&quot; pageHeight=&quot;740&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;title&quot; parent=&quot;1&quot; style=&quot;text;html=0;align=left;verticalAlign=middle;resizable=0;points=[];autosize=0;strokeColor=none;fillColor=none;fontSize=16;fontStyle=1;fontColor=#000000;&quot; value=&quot;DHBW Compass App OOA Analysis Class Diagram #3 (Grade Tracking, Simulation, Forecast and Target Planning)&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;12&quot; width=&quot;1560&quot; height=&quot;30&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;account&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;dashed=1;dashPattern=6 4;&quot; value=&quot;«external»&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;Account&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;260&quot; y=&quot;79&quot; width=&quot;220&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;studyProgress&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;StudyProgress&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;660&quot; y=&quot;60&quot; width=&quot;320&quot; height=&quot;82&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;studyProgress_a&quot; parent=&quot;studyProgress&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- /currentAverage: double [0..1]&amp;lt;br&amp;gt;- /simulatedAverage: double [0..1]&amp;lt;br&amp;gt;- /projectedAverage: double [0..1]&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;320&quot; height=&quot;52&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;targetPlan&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;TargetPlan&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;1100&quot; y=&quot;60&quot; width=&quot;260&quot; height=&quot;82&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;targetPlan_a&quot; parent=&quot;targetPlan&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- targetAverage: double {1.0..4.0}&amp;lt;br&amp;gt;- /requiredAverage: double [0..1]&amp;lt;br&amp;gt;- /reachable: bool&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;260&quot; height=&quot;52&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;gradeComponent&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;GradeComponent&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;270&quot; width=&quot;230&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;gradeComponent_a&quot; parent=&quot;gradeComponent&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- grade: double {1.0..5.0}&amp;lt;br&amp;gt;- weightPercent: int = 100 {1..100}&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;230&quot; height=&quot;38&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;examAttempt&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;ExamAttempt&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;390&quot; y=&quot;270&quot; width=&quot;260&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;examAttempt_a&quot; parent=&quot;examAttempt&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- attemptNumber: int&amp;lt;br&amp;gt;- /achievedModuleGrade: double [0..1]&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;260&quot; height=&quot;38&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;modulePlan&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;dashed=1;dashPattern=6 4;&quot; value=&quot;«external»&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;ModulePlan&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;700&quot; y=&quot;282&quot; width=&quot;240&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;simulationInput&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;«abstract»&amp;lt;br&amp;gt;&amp;lt;i&amp;gt;&amp;lt;b&amp;gt;SimulationInput&amp;lt;/b&amp;gt;&amp;lt;/i&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;1020&quot; y=&quot;270&quot; width=&quot;260&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;simulationInput_a&quot; parent=&quot;simulationInput&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- enteredGrade: double {1.0..4.0}&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;44&quot; width=&quot;260&quot; height=&quot;24&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;module&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;dashed=1;dashPattern=6 4;&quot; value=&quot;«external»&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;Module&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;700&quot; y=&quot;470&quot; width=&quot;240&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;module_a&quot; parent=&quot;module&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;dashed=1;dashPattern=6 4;&quot; value=&quot;- ectsCredits: int [0..1]&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;44&quot; width=&quot;240&quot; height=&quot;24&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;expectedGrade&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;ExpectedGrade&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;1120&quot; y=&quot;470&quot; width=&quot;180&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;expectedGrade_a&quot; parent=&quot;expectedGrade&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;180&quot; height=&quot;14&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;moduleForecast&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;&quot; value=&quot;&amp;lt;b&amp;gt;ModuleForecast&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;1340&quot; y=&quot;470&quot; width=&quot;260&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;moduleForecast_a&quot; parent=&quot;moduleForecast&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;&quot; value=&quot;- /forecastGrade: double {1.0..4.0}&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;30&quot; width=&quot;260&quot; height=&quot;24&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;difficultyRating&quot; parent=&quot;1&quot; style=&quot;swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=0;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;fontColor=#000000;fontSize=12;rounded=0;strokeWidth=1.2;dashed=1;dashPattern=6 4;&quot; value=&quot;«external»&amp;lt;br&amp;gt;&amp;lt;b&amp;gt;DifficultyRating&amp;lt;/b&amp;gt;&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;1340&quot; y=&quot;640&quot; width=&quot;260&quot; height=&quot;68&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;difficultyRating_a&quot; parent=&quot;difficultyRating&quot; style=&quot;text;strokeColor=#000000;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=6;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;fontColor=#000000;dashed=1;dashPattern=6 4;&quot; value=&quot;- ratingValue: int {1..10}&quot; vertex=&quot;1&quot;&gt;
+          &lt;mxGeometry y=&quot;44&quot; width=&quot;260&quot; height=&quot;24&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_owns&quot; parent=&quot;1&quot; source=&quot;account&quot; target=&quot;studyProgress&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; value=&quot;owns&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_owns_m0&quot; parent=&quot;e_owns&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.6667&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_owns_m1&quot; parent=&quot;e_owns&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.8556&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_refers&quot; parent=&quot;1&quot; source=&quot;studyProgress&quot; target=&quot;modulePlan&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; value=&quot;refers to&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_refers_m0&quot; parent=&quot;e_refers&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.8286&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_refers_m1&quot; parent=&quot;e_refers&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.8143&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_records&quot; parent=&quot;1&quot; source=&quot;studyProgress&quot; target=&quot;examAttempt&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=0.125;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; value=&quot;records&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;700&quot; y=&quot;205&quot; /&gt;
+              &lt;mxPoint x=&quot;520&quot; y=&quot;205&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_records_m0&quot; parent=&quot;e_records&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.8052&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_records_m1&quot; parent=&quot;e_records&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.9156&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_keeps&quot; parent=&quot;1&quot; source=&quot;studyProgress&quot; target=&quot;simulationInput&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=0.875;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; value=&quot;keeps&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;940&quot; y=&quot;205&quot; /&gt;
+              &lt;mxPoint x=&quot;1150&quot; y=&quot;205&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_keeps_m0&quot; parent=&quot;e_keeps&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.8225&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_keeps_m1&quot; parent=&quot;e_keeps&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.9231&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_target&quot; parent=&quot;1&quot; source=&quot;studyProgress&quot; target=&quot;targetPlan&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; value=&quot;has target&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_target_m0&quot; parent=&quot;e_target&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.5000&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_target_m1&quot; parent=&quot;e_target&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.7833&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_consists&quot; parent=&quot;1&quot; source=&quot;examAttempt&quot; target=&quot;gradeComponent&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;&quot; value=&quot;consists of&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_consists_m0&quot; parent=&quot;e_consists&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.5000&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_consists_m1&quot; parent=&quot;e_consists&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.7833&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_attempt_for&quot; parent=&quot;1&quot; source=&quot;examAttempt&quot; target=&quot;module&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; value=&quot;for&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.5000&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;520&quot; y=&quot;504.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_attempt_for_m0&quot; parent=&quot;e_attempt_for&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.9306&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_attempt_for_m1&quot; parent=&quot;e_attempt_for&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.9249&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_input_for&quot; parent=&quot;1&quot; source=&quot;simulationInput&quot; target=&quot;module&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=none;exitX=0.11538461538461539;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;&quot; value=&quot;for&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.5600&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;1050&quot; y=&quot;504.0&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_input_for_m0&quot; parent=&quot;e_input_for&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.9130&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_input_for_m1&quot; parent=&quot;e_input_for&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.9058&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;0&quot; y=&quot;-11&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_contains&quot; parent=&quot;1&quot; source=&quot;modulePlan&quot; target=&quot;module&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=diamondThin;startFill=1;startSize=16;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; value=&quot;contains&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_contains_m0&quot; parent=&quot;e_contains&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;1&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.5833&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_contains_m1&quot; parent=&quot;e_contains&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.8194&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_based&quot; parent=&quot;1&quot; source=&quot;moduleForecast&quot; target=&quot;difficultyRating&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=none;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; value=&quot;based on&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; x=&quot;0.0000&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_based_m0&quot; parent=&quot;e_based&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;-0.7931&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;e_based_m1&quot; parent=&quot;e_based&quot; style=&quot;edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;&quot; value=&quot;0..*&quot; vertex=&quot;1&quot; connectable=&quot;0&quot;&gt;
+          &lt;mxGeometry x=&quot;0.7759&quot; relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;mxPoint x=&quot;16&quot; y=&quot;0&quot; as=&quot;offset&quot; /&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;g_expected&quot; parent=&quot;1&quot; source=&quot;expectedGrade&quot; target=&quot;simulationInput&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7307692307692307;entryY=1;entryDx=0;entryDy=0;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;g_forecast&quot; parent=&quot;1&quot; source=&quot;moduleForecast&quot; target=&quot;simulationInput&quot; edge=&quot;1&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1.2;fontSize=11;fontColor=#000000;labelBackgroundColor=#FFFFFF;startArrow=none;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.7307692307692307;entryY=1;entryDx=0;entryDy=0;&quot; value=&quot;&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;1470&quot; y=&quot;410&quot; /&gt;
+              &lt;mxPoint x=&quot;1210&quot; y=&quot;410&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;" style="background:#ffffff">
+<rect x="0" y="0" width="1640" height="740" fill="#ffffff"/>
+<text x="40" y="32" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#000">DHBW Compass App OOA Analysis Class Diagram #3 (Grade Tracking, Simulation, Forecast and Target Planning)</text>
+<polyline points="496.0,101.0 660.0,101.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="480.0,101.0 488.0,106.0 496.0,101.0 488.0,96.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="820.0,142.0 820.0,282.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="700.0,158.0 700.0,205.0 520.0,205.0 520.0,270.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="700.0,142.0 695.0,150.0 700.0,158.0 705.0,150.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="940.0,158.0 940.0,205.0 1150.0,205.0 1150.0,270.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="940.0,142.0 935.0,150.0 940.0,158.0 945.0,150.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="996.0,101.0 1100.0,101.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="980.0,101.0 988.0,106.0 996.0,101.0 988.0,96.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="374.0,304.0 270.0,304.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="390.0,304.0 382.0,299.0 374.0,304.0 382.0,309.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="520.0,338.0 520.0,504.0 700.0,504.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="1050.0,338.0 1050.0,504.0 940.0,504.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="820.0,342.0 820.0,470.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="820.0,326.0 815.0,334.0 820.0,342.0 825.0,334.0" fill="#000" stroke="#000" stroke-width="1.2"/>
+<polyline points="1470.0,524.0 1470.0,640.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polyline points="1210.0,470.0 1210.0,351.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="1210.0,338.0 1217.0,351.0 1203.0,351.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<polyline points="1470.0,470.0 1470.0,410.0 1210.0,410.0 1210.0,351.0" fill="none" stroke="#000" stroke-width="1.2"/>
+<polygon points="1210.0,338.0 1217.0,351.0 1203.0,351.0" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<rect x="553.2" y="94.0" width="33.5" height="14" fill="#fff"/>
+<text x="570.0" y="105.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">owns</text>
+<rect x="504.1" y="83.0" width="11.8" height="14" fill="#fff"/>
+<text x="510.0" y="94.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="634.9" y="83.0" width="24.3" height="14" fill="#fff"/>
+<text x="647.0" y="94.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="791.0" y="205.0" width="57.9" height="14" fill="#fff"/>
+<text x="820.0" y="216.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">refers to</text>
+<rect x="823.9" y="147.0" width="24.3" height="14" fill="#fff"/>
+<text x="836.0" y="158.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="830.1" y="262.0" width="11.8" height="14" fill="#fff"/>
+<text x="836.0" y="273.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="584.8" y="198.0" width="48.3" height="14" fill="#fff"/>
+<text x="609.0" y="209.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">records</text>
+<rect x="710.1" y="165.0" width="11.8" height="14" fill="#fff"/>
+<text x="716.0" y="176.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="523.9" y="250.0" width="24.3" height="14" fill="#fff"/>
+<text x="536.0" y="261.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="1027.9" y="198.0" width="36.2" height="14" fill="#fff"/>
+<text x="1046.0" y="209.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">keeps</text>
+<rect x="950.1" y="165.0" width="11.8" height="14" fill="#fff"/>
+<text x="956.0" y="176.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="1153.9" y="250.0" width="24.3" height="14" fill="#fff"/>
+<text x="1166.0" y="261.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="1008.0" y="94.0" width="64.0" height="14" fill="#fff"/>
+<text x="1040.0" y="105.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">has target</text>
+<rect x="1004.1" y="83.0" width="11.8" height="14" fill="#fff"/>
+<text x="1010.0" y="94.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="1074.9" y="83.0" width="24.3" height="14" fill="#fff"/>
+<text x="1087.0" y="94.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..1</text>
+<rect x="296.3" y="297.0" width="67.5" height="14" fill="#fff"/>
+<text x="330.0" y="308.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">consists of</text>
+<rect x="354.1" y="286.0" width="11.8" height="14" fill="#fff"/>
+<text x="360.0" y="297.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="270.9" y="286.0" width="24.3" height="14" fill="#fff"/>
+<text x="283.0" y="297.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1..*</text>
+<rect x="601.4" y="497.0" width="24.2" height="14" fill="#fff"/>
+<text x="613.5" y="508.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">for</text>
+<rect x="523.9" y="343.0" width="24.3" height="14" fill="#fff"/>
+<text x="536.0" y="354.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="681.1" y="486.0" width="11.8" height="14" fill="#fff"/>
+<text x="687.0" y="497.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="988.6" y="497.0" width="24.2" height="14" fill="#fff"/>
+<text x="1000.7" y="508.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">for</text>
+<rect x="1053.9" y="343.0" width="24.3" height="14" fill="#fff"/>
+<text x="1066.0" y="354.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="947.1" y="486.0" width="11.8" height="14" fill="#fff"/>
+<text x="953.0" y="497.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="794.1" y="391.0" width="51.9" height="14" fill="#fff"/>
+<text x="820.0" y="402.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">contains</text>
+<rect x="830.1" y="349.0" width="11.8" height="14" fill="#fff"/>
+<text x="836.0" y="360.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">1</text>
+<rect x="823.9" y="450.0" width="24.3" height="14" fill="#fff"/>
+<text x="836.0" y="461.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="1444.1" y="575.0" width="51.9" height="14" fill="#fff"/>
+<text x="1470.0" y="586.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">based on</text>
+<rect x="1473.9" y="529.0" width="24.3" height="14" fill="#fff"/>
+<text x="1486.0" y="540.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="1473.9" y="620.0" width="24.3" height="14" fill="#fff"/>
+<text x="1486.0" y="631.0" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#000">0..*</text>
+<rect x="260" y="79" width="220" height="44" fill="#fff" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="370.0" y="97" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">«external»</text>
+<text x="370.0" y="112" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">Account</text>
+<rect x="660" y="60" width="320" height="82" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="660" y1="90" x2="980" y2="90" stroke="#000" stroke-width="1.2"/>
+<text x="820.0" y="79" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">StudyProgress</text>
+<text x="668" y="105" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /currentAverage: double [0..1]</text>
+<text x="668" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /simulatedAverage: double [0..1]</text>
+<text x="668" y="133" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /projectedAverage: double [0..1]</text>
+<rect x="1100" y="60" width="260" height="82" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1100" y1="90" x2="1360" y2="90" stroke="#000" stroke-width="1.2"/>
+<text x="1230.0" y="79" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">TargetPlan</text>
+<text x="1108" y="105" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- targetAverage: double {1.0..4.0}</text>
+<text x="1108" y="119" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /requiredAverage: double [0..1]</text>
+<text x="1108" y="133" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /reachable: bool</text>
+<rect x="40" y="270" width="230" height="68" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="40" y1="300" x2="270" y2="300" stroke="#000" stroke-width="1.2"/>
+<text x="155.0" y="289" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">GradeComponent</text>
+<text x="48" y="315" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- grade: double {1.0..5.0}</text>
+<text x="48" y="329" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- weightPercent: int = 100 {1..100}</text>
+<rect x="390" y="270" width="260" height="68" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="390" y1="300" x2="650" y2="300" stroke="#000" stroke-width="1.2"/>
+<text x="520.0" y="289" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">ExamAttempt</text>
+<text x="398" y="315" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- attemptNumber: int</text>
+<text x="398" y="329" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /achievedModuleGrade: double [0..1]</text>
+<rect x="700" y="282" width="240" height="44" fill="#fff" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="820.0" y="300" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">«external»</text>
+<text x="820.0" y="315" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">ModulePlan</text>
+<rect x="1020" y="270" width="260" height="68" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1020" y1="314" x2="1280" y2="314" stroke="#000" stroke-width="1.2"/>
+<text x="1150.0" y="288" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">«abstract»</text>
+<text x="1150.0" y="303" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" font-style="italic" fill="#000">SimulationInput</text>
+<text x="1028" y="329" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- enteredGrade: double {1.0..4.0}</text>
+<rect x="700" y="470" width="240" height="68" fill="#fff" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="700" y1="514" x2="940" y2="514" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="820.0" y="488" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">«external»</text>
+<text x="820.0" y="503" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">Module</text>
+<text x="708" y="529" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- ectsCredits: int [0..1]</text>
+<rect x="1120" y="470" width="180" height="44" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1120" y1="500" x2="1300" y2="500" stroke="#000" stroke-width="1.2"/>
+<text x="1210.0" y="489" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">ExpectedGrade</text>
+<rect x="1340" y="470" width="260" height="54" fill="#fff" stroke="#000" stroke-width="1.2"/>
+<line x1="1340" y1="500" x2="1600" y2="500" stroke="#000" stroke-width="1.2"/>
+<text x="1470.0" y="489" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">ModuleForecast</text>
+<text x="1348" y="515" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- /forecastGrade: double {1.0..4.0}</text>
+<rect x="1340" y="640" width="260" height="68" fill="#fff" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="1340" y1="684" x2="1600" y2="684" stroke="#000" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="1470.0" y="658" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000">«external»</text>
+<text x="1470.0" y="673" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#000">DifficultyRating</text>
+<text x="1348" y="699" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000">- ratingValue: int {1..10}</text>
+</svg>
